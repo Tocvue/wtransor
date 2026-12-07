@@ -1,0 +1,82 @@
+{
+  "ranAt": "2026-12-02T08:31:12.677Z",
+  "nodeVersion": "v26.8.1",
+  "targetScript": "WhatsAppTranslator/Scripts/content.js",
+  "total": 12,
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "id": "F1",
+      "description": "New WA structure without .message-in/.message-out: vertical flex align-items flex-start/flex-end, including wide nearly-centered bubbles",
+      "status": "PASS",
+      "detail": "incoming=incoming, outgoing=outgoing, translateCalls=2"
+    },
+    {
+      "id": "F2",
+      "description": "Old .message-in / .message-out still wins over flex parent",
+      "status": "PASS",
+      "detail": "explicit .message-in/.message-out overrode conflicting flex align-items"
+    },
+    {
+      "id": "F3",
+      "description": "Narrow and wide conversation widths both classify direction properly",
+      "status": "PASS",
+      "detail": "verified narrow (360px) and wide (1100px) widths"
+    },
+    {
+      "id": "F4",
+      "description": "Unknown alignment (center or non-vertical-flex) is NOT classified incoming and NOT used for customer language or context",
+      "status": "PASS",
+      "detail": "unknown align-items=center & flex-direction=row skipped from scan, context, and draft language"
+    },
+    {
+      "id": "F5",
+      "description": "Quoted message excluded and does not set customer language",
+      "status": "PASS",
+      "detail": "quoted-message excluded from both scan and customer language resolution"
+    },
+    {
+      "id": "F6",
+      "description": "9+ already-loaded history messages are scanned newest-first with no last-8 cutoff",
+      "status": "PASS",
+      "detail": "translated all 12 messages newest-first (12 -> 1)"
+    },
+    {
+      "id": "F7",
+      "description": "Scroll-up appending older messages at the top triggers scan of newly loaded older nodes",
+      "status": "PASS",
+      "detail": "initial=6, after prepend older=4, total translated=10"
+    },
+    {
+      "id": "F8",
+      "description": "Conversation-switch async isolation: stale in-flight scan does not write to old or new chat",
+      "status": "PASS",
+      "detail": "stale Alice request discarded; Bob message translated cleanly"
+    },
+    {
+      "id": "F9",
+      "description": "Draft language resolution uses only true incoming messages (ignores outgoing foreign text)",
+      "status": "PASS",
+      "detail": "detectLanguage called on incoming \"Hola, cual es el precio?\", draft translated to ES"
+    },
+    {
+      "id": "F10",
+      "description": "Confirm replace leaves ONLY the translation in composer (no leftover Chinese draft, manual send only)",
+      "status": "PASS",
+      "detail": "composer=\"The lead time is about two weeks.\", sentCount=0"
+    },
+    {
+      "id": "F11",
+      "description": "Rapid A -> B -> A conversation switch discards stale A in-flight scan",
+      "status": "PASS",
+      "detail": "discarded stale A response; applied=FRESH_TRANSLATION_A"
+    },
+    {
+      "id": "F12",
+      "description": "Opening chat scrolls to latest message and keyboard shrink clamps #main above keyboard",
+      "status": "PASS",
+      "detail": "scrollTop=2000, maxMainHeight=420px, noWindowScrollFight=true"
+    }
+  ]
+}

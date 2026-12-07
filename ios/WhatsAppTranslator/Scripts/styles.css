@@ -1,0 +1,138 @@
+.wtx-translation {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+  width: fit-content !important;
+  max-width: min(480px, 82vw) !important;
+  margin: 5px 0 1px !important;
+  padding: 6px 9px !important;
+  border-left: 3px solid #16a36a !important;
+  border-radius: 5px !important;
+  background: rgba(19, 143, 92, .08) !important;
+  color: #34443b !important;
+  font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+  text-align: left !important;
+}
+.wtx-label { color: #13844f !important; font-size: 10px !important; font-weight: 700 !important; }
+.wtx-body { font-size: 13px !important; }
+.wtx-body[dir="rtl"] { text-align: right !important; }
+.wtx-error { border-left-color: #bd5547 !important; color: #8b342b !important; }
+#wtx-preview, #wtx-notice {
+  position: fixed !important;
+  z-index: 1000000 !important;
+  right: 22px !important;
+  bottom: 82px !important;
+  width: min(390px, calc(100vw - 36px)) !important;
+  box-sizing: border-box !important;
+  border: 1px solid #d8e1dc !important;
+  border-radius: 12px !important;
+  padding: 13px !important;
+  background: #fff !important;
+  box-shadow: 0 5px 24px rgba(21, 46, 34, .2) !important;
+  color: #17201c !important;
+  font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+.wtx-preview-heading { margin-bottom: 7px !important; color: #128c5b !important; font-weight: 700 !important; }
+.wtx-preview-source { margin-bottom: 8px !important; color: #77827c !important; font-size: 12px !important; }
+.wtx-preview-result { padding: 9px !important; border-radius: 7px !important; background: #f2f7f4 !important; white-space: pre-wrap !important; overflow-wrap: anywhere !important; }
+.wtx-preview-result[dir="rtl"] { text-align: right !important; }
+.wtx-preview-actions { display: flex !important; gap: 8px !important; margin-top: 10px !important; }
+.wtx-preview-actions button { flex: 1 !important; border: 0 !important; border-radius: 7px !important; padding: 8px !important; background: #128c5b !important; color: white !important; font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important; cursor: pointer !important; }
+.wtx-preview-actions button.wtx-secondary { flex: 0 0 70px !important; background: #edf1ee !important; color: #33433a !important; }
+#wtx-notice { width: auto !important; max-width: min(410px, calc(100vw - 36px)) !important; bottom: 84px !important; }
+#wtx-notice.wtx-error { border-color: #e4b6b0 !important; color: #8b342b !important; }
+
+/* Use the phone's visible area, including when the soft keyboard is up. */
+#wtx-preview, #wtx-notice {
+  right: auto !important;
+  left: calc(var(--wtx-visual-left, 0px) + 8px) !important;
+  bottom: calc(var(--wtx-visual-bottom, 0px) + 12px) !important;
+  width: min(390px, calc(var(--wtx-visual-width, 100vw) - 16px)) !important;
+  max-width: none !important;
+  max-height: max(100px, calc(var(--wtx-visual-height, 100vh) - 28px)) !important;
+  overflow: auto !important;
+}
+.wtx-preview-source { white-space: pre-wrap !important; overflow-wrap: anywhere !important; }
+.wtx-preview-actions { flex-wrap: wrap !important; }
+.wtx-preview-actions button { min-height: 40px !important; }
+#wtx-notice {
+  pointer-events: none !important;
+  z-index: 1000001 !important;
+  bottom: calc(var(--wtx-visual-bottom, 0px) + var(--wtx-composer-clearance, 76px)) !important;
+  padding: 9px 13px !important;
+}
+
+/* Fit WhatsApp Web strictly inside the visible viewport above the soft keyboard. */
+html.wtx-viewport-fit,
+html.wtx-viewport-fit body {
+  width: 100% !important;
+  max-width: 100vw !important;
+  height: var(--wtx-visual-height, 100%) !important;
+  min-height: 0 !important;
+  max-height: var(--wtx-visual-height, 100%) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+html.wtx-viewport-fit #app,
+html.wtx-viewport-fit #app .app-wrapper-web {
+  width: 100% !important;
+  max-width: 100vw !important;
+  height: var(--wtx-visual-height, 100%) !important;
+  min-height: 0 !important;
+  max-height: var(--wtx-visual-height, 100%) !important;
+  top: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+html.wtx-viewport-fit #app .two,
+html.wtx-viewport-fit #app [data-wtx-compact-view],
+html.wtx-viewport-fit #app [data-wtx-viewport-chain="true"] {
+  min-width: 0 !important;
+  max-width: 100vw !important;
+  min-height: 0 !important;
+  max-height: 100% !important;
+  top: 0 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+html.wtx-viewport-fit #app .two,
+html.wtx-viewport-fit #app [data-wtx-compact-view] {
+  width: 100% !important;
+  height: 100% !important;
+}
+html.wtx-viewport-fit #main {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: 100% !important;
+  max-height: 100% !important;
+}
+html.wtx-viewport-fit #main > header,
+html.wtx-viewport-fit #main > footer {
+  flex-shrink: 0 !important;
+}
+html.wtx-viewport-fit #main > :not(header):not(footer) {
+  min-height: 0 !important;
+}
+
+/* WhatsApp Web uses a desktop sidebar and conversation panel in the same row. */
+#app [data-wtx-compact-view] {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100vw !important;
+}
+#app [data-wtx-compact-view="list"] > [data-wtx-column="list"],
+#app [data-wtx-compact-view="chat"] > [data-wtx-column="chat"] {
+  flex: 1 1 0% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+#app [data-wtx-compact-view="list"] > [data-wtx-column="chat"],
+#app [data-wtx-compact-view="chat"] > [data-wtx-column="list"],
+#app [data-wtx-compact-view="chat"] > [data-wtx-column="rail"] {
+  display: none !important;
+}

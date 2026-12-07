@@ -1,0 +1,70 @@
+{
+  "ranAt": "2026-11-21T16:28:37.210Z",
+  "nodeVersion": "v26.8.1",
+  "targetScript": "app/src/main/assets/scripts/content.js",
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "id": "A1",
+      "description": "Android WebMessageListener bridge + duplicate injection guard + slab viewport meta",
+      "status": "PASS",
+      "detail": "viewport=\"width=device-width, initial-scale=1, maximum-scale=1, interactive-widget=resizes-content\", settingsCalls=1"
+    },
+    {
+      "id": "A2",
+      "description": "New WA flex parent direction (wide nearly-centered bubbles) via Android bridge",
+      "status": "PASS",
+      "detail": "flex-start -> incoming, flex-end -> outgoing"
+    },
+    {
+      "id": "A3",
+      "description": "Old .message-in/.message-out wins over flex parent",
+      "status": "PASS",
+      "detail": "explicit markers override flex parent"
+    },
+    {
+      "id": "A4",
+      "description": "Unknown alignment skipped from scan, context, and customer language",
+      "status": "PASS",
+      "detail": "unknown direction never treated as Customer"
+    },
+    {
+      "id": "A5",
+      "description": "Quoted message excluded and cannot set customer language",
+      "status": "PASS",
+      "detail": "quoted text excluded"
+    },
+    {
+      "id": "A6",
+      "description": "12 loaded history messages + scroll-up prepend older messages (no 8-cap)",
+      "status": "PASS",
+      "detail": "initial=12 newest-first, after prepend=15 total"
+    },
+    {
+      "id": "A7",
+      "description": "Conversation-switch async isolation (stale in-flight scan discarded)",
+      "status": "PASS",
+      "detail": "stale Alice response blocked; Bob translated"
+    },
+    {
+      "id": "A8",
+      "description": "Draft language uses incoming only + confirm replace leaves translation only (including beforeinput fallback)",
+      "status": "PASS",
+      "detail": "incoming-only ES detected, Chromium beforeinput replace committed \"La garantía es de un año.\", sent=0"
+    },
+    {
+      "id": "A9",
+      "description": "Opening chat scrolls to latest message and keyboard shrink clamps #main above keyboard",
+      "status": "PASS",
+      "detail": "scrollTop=2400, maxMainHeight=410px, noWindowScrollFight=true"
+    },
+    {
+      "id": "A10",
+      "description": "Chromium paste replacement succeeds even when Selection normalizes anchorNode to parent element",
+      "status": "PASS",
+      "detail": "paste committed cleanly with normalized selection: \"Hermano, ¿cuándo se va a realizar el pago exactamente?\""
+    }
+  ]
+}

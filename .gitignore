@@ -1,0 +1,25 @@
+.DS_Store
+.env
+.env.*
+
+# iOS / Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+release/
+local.properties
+keystore/
+keystore.properties
+*.apk
+*.aab
+*.jks
+*.keystore

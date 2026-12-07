@@ -1,0 +1,188 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A00000000000000000000001 = {isa = PBXBuildFile; fileRef = A00000000000000000000011; };
+        A00000000000000000000002 = {isa = PBXBuildFile; fileRef = A00000000000000000000012; };
+        A00000000000000000000003 = {isa = PBXBuildFile; fileRef = A00000000000000000000013; };
+        A00000000000000000000004 = {isa = PBXBuildFile; fileRef = A00000000000000000000015; };
+        A00000000000000000000005 = {isa = PBXBuildFile; fileRef = A00000000000000000000017; };
+        A00000000000000000000006 = {isa = PBXBuildFile; fileRef = A00000000000000000000018; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A00000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+        A00000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSession.swift; sourceTree = "<group>"; };
+        A00000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepSeek.swift; sourceTree = "<group>"; };
+        A00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        A00000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = folder; path = Scripts; sourceTree = "<group>"; };
+        A00000000000000000000016 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WhatsAppTranslator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000017 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        A00000000000000000000018 = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+        A00000000000000000000021 = {
+            isa = PBXGroup;
+            children = (A00000000000000000000022, A00000000000000000000023);
+            sourceTree = "<group>";
+        };
+        A00000000000000000000022 = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000011,
+                A00000000000000000000012,
+                A00000000000000000000013,
+                A00000000000000000000014,
+                A00000000000000000000015,
+                A00000000000000000000017,
+                A00000000000000000000018,
+            );
+            path = WhatsAppTranslator;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000023 = {
+            isa = PBXGroup;
+            children = (A00000000000000000000016);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A00000000000000000000031 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000061;
+            buildPhases = (A00000000000000000000041, A00000000000000000000042, A00000000000000000000043);
+            buildRules = ();
+            dependencies = ();
+            name = WhatsAppTranslator;
+            productName = WhatsAppTranslator;
+            productReference = A00000000000000000000016;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXBuildPhases section */
+        A00000000000000000000041 = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A00000000000000000000042 = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A00000000000000000000043 = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A00000000000000000000004, A00000000000000000000005, A00000000000000000000006);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXBuildPhases section */
+
+/* Begin PBXProject section */
+        A00000000000000000000051 = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                TargetAttributes = { A00000000000000000000031 = { ProvisioningStyle = Automatic; }; };
+            };
+            buildConfigurationList = A00000000000000000000062;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = "zh-Hans";
+            hasScannedForEncodings = 0;
+            knownRegions = ("zh-Hans", Base);
+            mainGroup = A00000000000000000000021;
+            productRefGroup = A00000000000000000000023;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A00000000000000000000031);
+        };
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+        A00000000000000000000071 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        A00000000000000000000072 = {
+            isa = XCBuildConfiguration;
+            buildSettings = { SWIFT_COMPILATION_MODE = wholemodule; };
+            name = Release;
+        };
+        A00000000000000000000073 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CLANG_ENABLE_MODULES = YES;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 8;
+                DEVELOPMENT_TEAM = ZGLY2JC5S4;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = WhatsAppTranslator/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+                MARKETING_VERSION = 0.1.6;
+                PRODUCT_BUNDLE_IDENTIFIER = com.tocvue.wtx.iphoneprototype;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+        A00000000000000000000074 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CLANG_ENABLE_MODULES = YES;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 8;
+                DEVELOPMENT_TEAM = ZGLY2JC5S4;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = WhatsAppTranslator/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+                MARKETING_VERSION = 0.1.6;
+                PRODUCT_BUNDLE_IDENTIFIER = com.tocvue.wtx.iphoneprototype;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SUPPORTS_MACCATALYST = NO;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A00000000000000000000061 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A00000000000000000000073, A00000000000000000000074);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A00000000000000000000062 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A00000000000000000000071, A00000000000000000000072);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+
+    };
+    rootObject = A00000000000000000000051;
+}
